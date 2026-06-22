@@ -22,6 +22,9 @@ Alias: $request-priority = http://hl7.org/fhir/request-priority
 // Obligation extension
 Alias: $obligation = http://hl7.org/fhir/StructureDefinition/obligation
 
+// CapabilityStatement conformance expectation extension
+Alias: $exp = http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation
+
 // PH Core ActorDefinitions for obligations
 // Using lowercase aliases with $ prefix (like EU EPS) for concise RuleSet usage
 // These resolve to full canonical URLs required by the obligation extension
