@@ -75,11 +75,6 @@ Usage: #definition
 * rest[=].resource[=].searchParam[=].name = "name"
 * rest[=].resource[=].searchParam[=].type = #string
 * rest[=].resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Organization-name"
-* rest[=].resource[=].searchParam[+].extension[$exp].valueCode = #MAY
-* rest[=].resource[=].searchParam[=].name = "active"
-* rest[=].resource[=].searchParam[=].type = #token
-* rest[=].resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Organization-active"
-
 // ============================================================
 // Practitioner
 // ============================================================
@@ -103,11 +98,6 @@ Usage: #definition
 * rest[=].resource[=].searchParam[=].name = "name"
 * rest[=].resource[=].searchParam[=].type = #string
 * rest[=].resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Practitioner-name"
-* rest[=].resource[=].searchParam[+].extension[$exp].valueCode = #MAY
-* rest[=].resource[=].searchParam[=].name = "active"
-* rest[=].resource[=].searchParam[=].type = #token
-* rest[=].resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Practitioner-active"
-
 // ============================================================
 // PractitionerRole
 // ============================================================
